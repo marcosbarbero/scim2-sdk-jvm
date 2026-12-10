@@ -59,7 +59,7 @@
         <kotlin.jvm-target>23</kotlin.jvm-target>
         <kotlin.version>2.5.0</kotlin.version>
         <kotest.version>6.2.7</kotest.version>
-        <mockk.version>1.14.12</mockk.version>
+        <mockk.version>1.14.13</mockk.version>
         <spring-boot.version>4.2.0</spring-boot.version>
 
         <kotlinx-coroutines.version>1.11.0</kotlinx-coroutines.version>
