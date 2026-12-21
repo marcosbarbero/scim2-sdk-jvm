@@ -65,7 +65,7 @@
         <kotlinx-coroutines.version>1.11.0</kotlinx-coroutines.version>
         <okhttp.version>5.5.1</okhttp.version>
         <testcontainers.version>2.0.5</testcontainers.version>
-        <wiremock.version>3.13.2</wiremock.version>
+        <wiremock.version>3.13.3</wiremock.version>
         <pact.version>4.7.7</pact.version>
 
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
